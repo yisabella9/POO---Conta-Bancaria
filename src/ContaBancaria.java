@@ -6,7 +6,7 @@ public class ContaBancaria {
     public ContaBancaria(String titular, int numeroConta, double saldoInicial) {
         this.titular = titular;
         this.numeroConta = numeroConta;
-        this.saldo = saldoInicial; // agora usa o saldo passado
+        this.saldo = saldoInicial;
     }
 
     public String getTitular() {
